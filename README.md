@@ -1,5 +1,7 @@
 # PiPNN
 
+## Note: our recommended implementation of PiPNN is part of the Google GINGER ANNS library: https://github.com/google/ginger
+
 PiPNN is a new nearest-neighbor search algorithm built as part of the ParlayANN library of approximate nearest neighbor search algorithms. It is written in C++ and uses parallel primitives from [ParlayLib](https://cmuparlay.github.io/parlaylib/). 
 
 To install, [clone the repo](https://github.com/cmuparlay/ParlayANN/tree/main) and then initiate the ParlayLib submodule:
